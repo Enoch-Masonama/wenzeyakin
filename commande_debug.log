@@ -1,0 +1,60 @@
+[2026-05-06 23:25:25] DEBUG: POST handler start
+[2026-05-06 23:25:25] DEBUG: raw length=188
+[2026-05-06 23:25:25] DEBUG: inserted commande_id=1, reference=CMD060526001, qr=qr/qr_CMD060526001.png
+[2026-05-06 23:25:25] DEBUG: checking qrlib candidate=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php exists=yes
+[2026-05-06 23:25:25] DEBUG: including qrlib=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php
+[2026-05-06 23:25:25] DEBUG: qrDir exists and writable
+[2026-05-06 23:25:25]
+RAW_REQUEST: {"client_name":"Masonama","client_gender":"M","client_address":"ggg","client_phone":"0904960802","cart":[{"id_article":1,"nom_article":"Smartphone XYZ","prix_unitaire":2300,"quantite":1}]}
+RESPONSE: {"success":true,"message":"Commande créée avec succès.","qr":"qr\/qr_CMD060526001.png","reference":"CMD060526001","commande_id":1}
+DB_ERROR: 
+[2026-05-07 19:11:51] DEBUG: POST handler start
+[2026-05-07 19:11:51] DEBUG: raw length=185
+[2026-05-07 19:11:51] DEBUG: inserted commande_id=2, reference=CMD070526001, qr=qr/qr_CMD070526001.png
+[2026-05-07 19:11:51] DEBUG: checking qrlib candidate=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php exists=yes
+[2026-05-07 19:11:51] DEBUG: including qrlib=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php
+[2026-05-07 19:11:51] DEBUG: qrDir exists and writable
+[2026-05-07 19:11:51]
+RAW_REQUEST: {"client_name":"Enoch","client_gender":"M","client_address":"iii","client_phone":"0904960802","cart":[{"id_article":1,"nom_article":"Smartphone XYZ","prix_unitaire":2300,"quantite":1}]}
+RESPONSE: {"success":true,"message":"Commande créée avec succès.","qr":"qr\/qr_CMD070526001.png","reference":"CMD070526001","commande_id":2}
+DB_ERROR: 
+[2026-05-07 21:32:49] DEBUG: POST handler start
+[2026-05-07 21:32:49] DEBUG: raw length=188
+[2026-05-07 21:32:49] DEBUG: inserted commande_id=1, reference=CMD070526001, qr=qr/qr_CMD070526001.png
+[2026-05-07 21:32:49] DEBUG: checking qrlib candidate=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php exists=yes
+[2026-05-07 21:32:49] DEBUG: including qrlib=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php
+[2026-05-07 21:32:49] DEBUG: qrDir exists and writable
+[2026-05-07 21:32:49]
+RAW_REQUEST: {"client_name":"Masonama","client_gender":"M","client_address":"bbb","client_phone":"0904960802","cart":[{"id_article":1,"nom_article":"Smartphone XYZ","prix_unitaire":2300,"quantite":1}]}
+RESPONSE: {"success":true,"message":"Commande créée avec succès.","qr":"qr\/qr_CMD070526001.png","reference":"CMD070526001","commande_id":1}
+DB_ERROR: 
+[2026-05-07 22:35:39] DEBUG: POST handler start
+[2026-05-07 22:35:39] DEBUG: raw length=186
+[2026-05-07 22:35:39] DEBUG: inserted commande_id=2, reference=CMD070526002, qr=qr/qr_CMD070526002.png
+[2026-05-07 22:35:39] DEBUG: checking qrlib candidate=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php exists=yes
+[2026-05-07 22:35:39] DEBUG: including qrlib=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php
+[2026-05-07 22:35:39] DEBUG: qrDir exists and writable
+[2026-05-07 22:35:39]
+RAW_REQUEST: {"client_name":"Enoch","client_gender":"M","client_address":"hhhh","client_phone":"0904960802","cart":[{"id_article":1,"nom_article":"Smartphone XYZ","prix_unitaire":2300,"quantite":1}]}
+RESPONSE: {"success":true,"message":"Commande créée avec succès.","qr":"qr\/qr_CMD070526002.png","reference":"CMD070526002","commande_id":2}
+DB_ERROR: 
+[2026-05-07 23:40:54] DEBUG: POST handler start
+[2026-05-07 23:40:54] DEBUG: raw length=195
+[2026-05-07 23:40:54] DEBUG: inserted commande_id=3, reference=CMD070526003, qr=qr/qr_CMD070526003.png
+[2026-05-07 23:40:54] DEBUG: checking qrlib candidate=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php exists=yes
+[2026-05-07 23:40:54] DEBUG: including qrlib=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php
+[2026-05-07 23:40:54] DEBUG: qrDir exists and writable
+[2026-05-07 23:40:54]
+RAW_REQUEST: {"client_name":"Enoch Masonama","client_gender":"F","client_address":"Bwbw","client_phone":"0904960802","cart":[{"id_article":1,"nom_article":"Smartphone XYZ","prix_unitaire":2300,"quantite":3}]}
+RESPONSE: {"success":true,"message":"Commande créée avec succès.","qr":"qr\/qr_CMD070526003.png","reference":"CMD070526003","commande_id":3}
+DB_ERROR: 
+[2026-05-08 00:11:31] DEBUG: POST handler start
+[2026-05-08 00:11:31] DEBUG: raw length=193
+[2026-05-08 00:11:31] DEBUG: inserted commande_id=4, reference=CMD080526001, qr=qr/qr_CMD080526001.png
+[2026-05-08 00:11:31] DEBUG: checking qrlib candidate=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php exists=yes
+[2026-05-08 00:11:31] DEBUG: including qrlib=C:\xampp\htdocs\wenzeyakin/lib/qrlib.php
+[2026-05-08 00:11:31] DEBUG: qrDir exists and writable
+[2026-05-08 00:11:31]
+RAW_REQUEST: {"client_name":"Enoch Masonama","client_gender":"M","client_address":"Df","client_phone":"0904960802","cart":[{"id_article":1,"nom_article":"Smartphone XYZ","prix_unitaire":2300,"quantite":1}]}
+RESPONSE: {"success":true,"message":"Commande créée avec succès.","qr":"qr\/qr_CMD080526001.png","reference":"CMD080526001","commande_id":4}
+DB_ERROR: 

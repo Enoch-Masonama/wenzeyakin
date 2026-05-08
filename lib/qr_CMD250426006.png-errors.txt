@@ -1,0 +1,1 @@
+2026-04-25 23:22:34: Implicit conversion from float 0.5 to int loses precision
